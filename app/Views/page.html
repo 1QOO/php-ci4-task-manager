@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="/style.css" type="text/css" />
+  <script src="/script.js" type="module"></script>
+  <script type="text/javascript" src="/modules/createTask.js"></script>
+  <script type="text/javascript" src="/modules/deleteTask.js"></script>
+  <script type="text/javascript" src="/modules/editTask.js"></script>
+</head>
+<body>
+    <div id="root">
+      <div id="add-task-panel">
+        <form>
+          <input type="number" id="id" disabled />
+          <label for="title">Title</label>
+          <input type="text" name="title" id="title" placeholder="Title" />
+          <label for="description">Description</label>
+          <textarea
+            name="description"
+            id="description"
+            cols="30"
+            rows="10"
+            placeholder="Description"></textarea>
+          <button type="submit" onclick="createTask()" id="add-task-button">Add Task</button>
+          <div id="edit-button-container">
+            <button type="submit" onclick="submitEditedTask()" id="submit-edited-task-button">Submit</button>
+            <button onclick="cancelEditingTask()" id="cancel-editing-task-button">Cancel</button>
+          </div>
+        </form>
+      </div>
+      <div id="task-display">
+        <h1>Task manager</h1>
+        <table>
+          <tbody>
+          </tbody>
+        </table>
+      </div>
+    </div>
+</body>
+</html>

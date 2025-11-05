@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#root{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-flow: row nowrap;
+    padding: 1rem;
+    gap: 1rem;
+    background-color: skyblue;
+}
+
+/* ADD AND EDIT TASK PANEL */
+#add-task-panel{
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 5px 3px gray;
+    background-color: white;
+    padding: 2rem 1rem;
+}
+form{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}
+label{
+    display: none;
+}
+input{
+    padding: 0.2rem;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    border: 1px solid gray;
+}
+#id{display: none;}
+textarea{
+    font-size: 1rem;
+    padding: 0.2rem;
+    resize: none;
+}
+#add-task-button{
+    margin: auto;
+    padding: 0.5rem;
+    width: 80%;
+    font-size: 2rem;
+    font-weight: bolder;
+    border: 5px solid skyblue;
+    border-radius: 15px;
+    background-color: lightblue;
+}
+button:hover{
+    cursor: pointer;
+}
+#edit-button-container{
+    display: none;
+    flex-flow: row nowrap;
+    margin: auto;
+    gap: 1rem;
+}
+#submit-edited-task-button{
+    padding: 0.5rem;
+    font-weight: bolder;
+    border: 5px solid rgb(33, 33, 255);
+    border-radius: 15px;
+    background-color: blue;
+    color: white;
+    font-size: 1.5rem;
+}
+#cancel-editing-task-button{
+    padding: 0.5rem;
+    font-weight: bolder;
+    border: 5px solid rgb(255, 79, 79);
+    border-radius: 15px;
+    background-color: red;
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* TASK DISPLAY */
+#task-display{
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 5px 3px gray;
+    background-color: white;
+    padding: 2rem 1rem;
+    flex-grow: 1;
+}
+h1{
+    text-align: center;
+    font-size: 2.5rem;
+    color: rgb(51, 51, 255);
+    border-bottom: 3px solid gray;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+.edited{background-color: skyblue;}
+td{
+    border: 2px solid gray;
+}
+.check-column{
+    width: 1%;
+    border: none;
+    vertical-align: top;
+}
+.check-button-container{
+    width: fit-content;
+    padding:0.2rem;
+
+}
+.check-button{
+    height: 1.5rem;
+    width: 1.5rem;
+}
+.checked{
+    background-image: url("/img/check.webp");
+    background-size: contain;
+    border: none;
+}
+.task-id{
+    display: none;
+}
+.task-title{
+    padding: 0 1rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.task-description{
+    display: none;
+    margin: 1rem 0;
+    padding: 1rem 0;
+    border-top: 2px solid gray;
+    font-size: 1.2rem;
+    font-weight: normal;
+}
+#show-desc{display: block;}
+.button-column{
+    width: 1%;
+    vertical-align: top;
+}
+.button-column>div{
+    width: max-content;
+    padding: 0.3rem;
+}
+.show-desc-task-button{
+    padding: 0.2rem 0.5em;
+    border: 2px solid lightyellow;
+    border-radius: 15px;
+    background-color: yellow;
+}
+.edit-task-button{
+    padding: 0.2rem 0.5em;
+    border: 2px solid lightblue;
+    border-radius: 15px;
+    background-color: blue;
+    color: white;
+}
+.delete-task-button{
+    padding: 0.2rem 0.5em;
+    border: 2px solid rgb(255, 44, 44);
+    border-radius: 15px;
+    background-color: red;
+    color: white;
+}
